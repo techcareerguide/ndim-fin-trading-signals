@@ -4,25 +4,25 @@
     "name": "Reliance Industries Ltd.",
     "sector": "Energy & Conglomerate",
     "indexGroup": "Nifty 50",
-    "price": 1324.6,
-    "change": -11.1,
-    "changePercent": -0.83,
-    "volume": 4125770,
-    "high24h": 1336.7,
+    "price": 1341.6,
+    "change": 5.9,
+    "changePercent": 0.44,
+    "volume": 16640485,
+    "high24h": 1346.7,
     "low24h": 1322.6,
-    "signal": "SELL",
-    "signalStrength": 72,
-    "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 1324.6,
-    "targetPrice": 1192.14,
-    "stopLoss": 1390.83,
+    "signal": "HOLD",
+    "signalStrength": 50,
+    "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
+    "entryPrice": 1341.6,
+    "targetPrice": 1448.93,
+    "stopLoss": 1287.94,
     "indicators": {
-      "rsi": 49.27,
-      "macdLine": 23.9,
-      "signalLine": 32.5,
-      "histogram": -8.6,
-      "ema20": 1338.47,
-      "sma50": 1264.27
+      "rsi": 53.67,
+      "macdLine": 25.26,
+      "signalLine": 32.77,
+      "histogram": -7.52,
+      "ema20": 1340.09,
+      "sma50": 1264.61
     },
     "history": [
       {
@@ -628,12 +628,12 @@
       {
         "date": "2026-12-04",
         "open": 1335.5,
-        "high": 1336.7,
+        "high": 1346.7,
         "low": 1322.6,
-        "close": 1324.6,
-        "volume": 4125770,
-        "ema20": 1338.47,
-        "sma50": 1264.27
+        "close": 1341.6,
+        "volume": 16640485,
+        "ema20": 1340.09,
+        "sma50": 1264.61
       }
     ]
   },
@@ -642,25 +642,25 @@
     "name": "Tata Consultancy Services Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty 50",
-    "price": 2546.6,
-    "change": 46.6,
-    "changePercent": 1.86,
-    "volume": 1832540,
+    "price": 2546,
+    "change": 46,
+    "changePercent": 1.84,
+    "volume": 3787890,
     "high24h": 2562.7,
     "low24h": 2519.9,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 2546.6,
-    "targetPrice": 2801.26,
-    "stopLoss": 2419.27,
+    "entryPrice": 2546,
+    "targetPrice": 2800.6,
+    "stopLoss": 2418.7,
     "indicators": {
-      "rsi": 56.34,
-      "macdLine": 45.18,
-      "signalLine": 43.99,
-      "histogram": 1.2,
-      "ema20": 2495.34,
-      "sma50": 2365.1
+      "rsi": 56.3,
+      "macdLine": 45.14,
+      "signalLine": 43.98,
+      "histogram": 1.16,
+      "ema20": 2495.28,
+      "sma50": 2365.09
     },
     "history": [
       {
@@ -1268,10 +1268,10 @@
         "open": 2520,
         "high": 2562.7,
         "low": 2519.9,
-        "close": 2546.6,
-        "volume": 1832540,
-        "ema20": 2495.34,
-        "sma50": 2365.1
+        "close": 2546,
+        "volume": 3787890,
+        "ema20": 2495.28,
+        "sma50": 2365.09
       }
     ]
   },
@@ -1280,25 +1280,25 @@
     "name": "Infosys Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty 50",
-    "price": 1171.9,
-    "change": 20.1,
-    "changePercent": 1.75,
-    "volume": 3314325,
+    "price": 1171.3,
+    "change": 19.5,
+    "changePercent": 1.69,
+    "volume": 9931641,
     "high24h": 1180.9,
-    "low24h": 1159.9,
+    "low24h": 1158.1,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 1171.9,
-    "targetPrice": 1289.09,
-    "stopLoss": 1113.31,
+    "entryPrice": 1171.3,
+    "targetPrice": 1288.43,
+    "stopLoss": 1112.73,
     "indicators": {
-      "rsi": 55.89,
-      "macdLine": 11.85,
-      "signalLine": 10.28,
-      "histogram": 1.57,
-      "ema20": 1146.65,
-      "sma50": 1107.2
+      "rsi": 55.8,
+      "macdLine": 11.8,
+      "signalLine": 10.27,
+      "histogram": 1.53,
+      "ema20": 1146.59,
+      "sma50": 1107.19
     },
     "history": [
       {
@@ -1905,11 +1905,11 @@
         "date": "2026-12-04",
         "open": 1160,
         "high": 1180.9,
-        "low": 1159.9,
-        "close": 1171.9,
-        "volume": 3314325,
-        "ema20": 1146.65,
-        "sma50": 1107.2
+        "low": 1158.1,
+        "close": 1171.3,
+        "volume": 9931641,
+        "ema20": 1146.59,
+        "sma50": 1107.19
       }
     ]
   },
@@ -1918,25 +1918,25 @@
     "name": "HDFC Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty 50",
-    "price": 859.3,
-    "change": -2.7,
-    "changePercent": -0.31,
-    "volume": 11144353,
-    "high24h": 866.9,
+    "price": 862.1,
+    "change": 0.1,
+    "changePercent": 0.01,
+    "volume": 31059686,
+    "high24h": 871.8,
     "low24h": 846,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 859.3,
-    "targetPrice": 945.23,
-    "stopLoss": 816.33,
+    "entryPrice": 862.1,
+    "targetPrice": 948.31,
+    "stopLoss": 819,
     "indicators": {
-      "rsi": 66.75,
-      "macdLine": 33.52,
-      "signalLine": 33.23,
-      "histogram": 0.29,
-      "ema20": 825.26,
-      "sma50": 757.9
+      "rsi": 67.93,
+      "macdLine": 33.74,
+      "signalLine": 33.27,
+      "histogram": 0.47,
+      "ema20": 825.53,
+      "sma50": 757.96
     },
     "history": [
       {
@@ -2542,12 +2542,12 @@
       {
         "date": "2026-12-04",
         "open": 857.2,
-        "high": 866.9,
+        "high": 871.8,
         "low": 846,
-        "close": 859.3,
-        "volume": 11144353,
-        "ema20": 825.26,
-        "sma50": 757.9
+        "close": 862.1,
+        "volume": 31059686,
+        "ema20": 825.53,
+        "sma50": 757.96
       }
     ]
   },
@@ -2556,25 +2556,25 @@
     "name": "ICICI Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty 50",
-    "price": 1654.1,
-    "change": 11.1,
-    "changePercent": 0.68,
-    "volume": 4394242,
-    "high24h": 1660.2,
+    "price": 1663,
+    "change": 20,
+    "changePercent": 1.22,
+    "volume": 11492660,
+    "high24h": 1667.4,
     "low24h": 1630.7,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 1654.1,
-    "targetPrice": 1786.43,
-    "stopLoss": 1587.94,
+    "entryPrice": 1663,
+    "targetPrice": 1796.04,
+    "stopLoss": 1596.48,
     "indicators": {
-      "rsi": 63.71,
-      "macdLine": 54.62,
-      "signalLine": 56.86,
-      "histogram": -2.25,
-      "ema20": 1592.25,
-      "sma50": 1460.46
+      "rsi": 64.64,
+      "macdLine": 55.33,
+      "signalLine": 57,
+      "histogram": -1.68,
+      "ema20": 1593.09,
+      "sma50": 1460.64
     },
     "history": [
       {
@@ -3180,12 +3180,12 @@
       {
         "date": "2026-12-04",
         "open": 1646.9,
-        "high": 1660.2,
+        "high": 1667.4,
         "low": 1630.7,
-        "close": 1654.1,
-        "volume": 4394242,
-        "ema20": 1592.25,
-        "sma50": 1460.46
+        "close": 1663,
+        "volume": 11492660,
+        "ema20": 1593.09,
+        "sma50": 1460.64
       }
     ]
   },
@@ -3194,25 +3194,25 @@
     "name": "State Bank of India",
     "sector": "Financial Services",
     "indexGroup": "Nifty 50",
-    "price": 1121.7,
-    "change": 5.7,
-    "changePercent": 0.51,
-    "volume": 3794132,
-    "high24h": 1126.6,
+    "price": 1126.9,
+    "change": 10.9,
+    "changePercent": 0.98,
+    "volume": 11239296,
+    "high24h": 1135,
     "low24h": 1106.8,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 1121.7,
-    "targetPrice": 1211.44,
-    "stopLoss": 1076.83,
+    "entryPrice": 1126.9,
+    "targetPrice": 1217.05,
+    "stopLoss": 1081.82,
     "indicators": {
-      "rsi": 58.95,
-      "macdLine": 34.07,
-      "signalLine": 38.45,
-      "histogram": -4.38,
-      "ema20": 1101.74,
-      "sma50": 1021.58
+      "rsi": 59.92,
+      "macdLine": 34.48,
+      "signalLine": 38.53,
+      "histogram": -4.05,
+      "ema20": 1102.24,
+      "sma50": 1021.68
     },
     "history": [
       {
@@ -3818,12 +3818,12 @@
       {
         "date": "2026-12-04",
         "open": 1115.2,
-        "high": 1126.6,
+        "high": 1135,
         "low": 1106.8,
-        "close": 1121.7,
-        "volume": 3794132,
-        "ema20": 1101.74,
-        "sma50": 1021.58
+        "close": 1126.9,
+        "volume": 11239296,
+        "ema20": 1102.24,
+        "sma50": 1021.68
       }
     ]
   },
@@ -3832,25 +3832,25 @@
     "name": "Bharti Airtel Ltd.",
     "sector": "Telecommunications",
     "indexGroup": "Nifty 50",
-    "price": 2051.5,
-    "change": -2.4,
-    "changePercent": -0.12,
-    "volume": 597104,
+    "price": 2049,
+    "change": -4.9,
+    "changePercent": -0.24,
+    "volume": 3447678,
     "high24h": 2069,
     "low24h": 2040.7,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 2051.5,
-    "targetPrice": 1846.35,
-    "stopLoss": 2154.08,
+    "entryPrice": 2049,
+    "targetPrice": 1844.1,
+    "stopLoss": 2151.45,
     "indicators": {
-      "rsi": 49.34,
-      "macdLine": 26.63,
-      "signalLine": 45.04,
-      "histogram": -18.41,
-      "ema20": 2074.07,
-      "sma50": 1960.08
+      "rsi": 49.01,
+      "macdLine": 26.43,
+      "signalLine": 45,
+      "histogram": -18.57,
+      "ema20": 2073.83,
+      "sma50": 1960.03
     },
     "history": [
       {
@@ -4458,10 +4458,10 @@
         "open": 2053.7,
         "high": 2069,
         "low": 2040.7,
-        "close": 2051.5,
-        "volume": 597104,
-        "ema20": 2074.07,
-        "sma50": 1960.08
+        "close": 2049,
+        "volume": 3447678,
+        "ema20": 2073.83,
+        "sma50": 1960.03
       }
     ]
   },
@@ -4470,25 +4470,25 @@
     "name": "Larsen & Toubro Ltd.",
     "sector": "Construction & Engineering",
     "indexGroup": "Nifty 50",
-    "price": 4117.4,
-    "change": -12.6,
-    "changePercent": -0.31,
-    "volume": 131968,
+    "price": 4110.7,
+    "change": -19.3,
+    "changePercent": -0.47,
+    "volume": 948710,
     "high24h": 4148,
     "low24h": 4101,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 4117.4,
-    "targetPrice": 4446.79,
-    "stopLoss": 3952.7,
+    "entryPrice": 4110.7,
+    "targetPrice": 4439.56,
+    "stopLoss": 3946.27,
     "indicators": {
-      "rsi": 55.24,
-      "macdLine": 60.08,
-      "signalLine": 77.58,
-      "histogram": -17.51,
-      "ema20": 4094.6,
-      "sma50": 3909.06
+      "rsi": 54.57,
+      "macdLine": 59.54,
+      "signalLine": 77.47,
+      "histogram": -17.93,
+      "ema20": 4093.96,
+      "sma50": 3908.92
     },
     "history": [
       {
@@ -5096,10 +5096,10 @@
         "open": 4143,
         "high": 4148,
         "low": 4101,
-        "close": 4117.4,
-        "volume": 131968,
-        "ema20": 4094.6,
-        "sma50": 3909.06
+        "close": 4110.7,
+        "volume": 948710,
+        "ema20": 4093.96,
+        "sma50": 3908.92
       }
     ]
   },
@@ -5108,25 +5108,25 @@
     "name": "ITC Ltd.",
     "sector": "Fast Moving Consumer Goods",
     "indexGroup": "Nifty 50",
-    "price": 299.5,
-    "change": 0.5,
-    "changePercent": 0.17,
-    "volume": 3954711,
-    "high24h": 302.8,
+    "price": 302.15,
+    "change": 3.15,
+    "changePercent": 1.05,
+    "volume": 16020363,
+    "high24h": 305,
     "low24h": 297.9,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 299.5,
-    "targetPrice": 323.46,
-    "stopLoss": 287.52,
+    "entryPrice": 302.15,
+    "targetPrice": 326.32,
+    "stopLoss": 290.06,
     "indicators": {
-      "rsi": 58.89,
-      "macdLine": 8.45,
-      "signalLine": 9.3,
-      "histogram": -0.85,
-      "ema20": 295.47,
-      "sma50": 276.9
+      "rsi": 61.01,
+      "macdLine": 8.66,
+      "signalLine": 9.34,
+      "histogram": -0.68,
+      "ema20": 295.73,
+      "sma50": 276.96
     },
     "history": [
       {
@@ -5732,12 +5732,12 @@
       {
         "date": "2026-12-04",
         "open": 299.9,
-        "high": 302.8,
+        "high": 305,
         "low": 297.9,
-        "close": 299.5,
-        "volume": 3954711,
-        "ema20": 295.47,
-        "sma50": 276.9
+        "close": 302.15,
+        "volume": 16020363,
+        "ema20": 295.73,
+        "sma50": 276.96
       }
     ]
   },
@@ -5746,25 +5746,25 @@
     "name": "Hindustan Unilever Ltd.",
     "sector": "Fast Moving Consumer Goods",
     "indexGroup": "Nifty 50",
-    "price": 2194.4,
-    "change": 27,
-    "changePercent": 1.25,
-    "volume": 1652808,
-    "high24h": 2217,
+    "price": 2207,
+    "change": 39.6,
+    "changePercent": 1.83,
+    "volume": 3149128,
+    "high24h": 2224.8,
     "low24h": 2157.7,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 2194.4,
-    "targetPrice": 2413.84,
-    "stopLoss": 2084.68,
+    "entryPrice": 2207,
+    "targetPrice": 2427.7,
+    "stopLoss": 2096.65,
     "indicators": {
-      "rsi": 69.99,
-      "macdLine": 67.02,
-      "signalLine": 56.64,
-      "histogram": 10.38,
-      "ema20": 2075.58,
-      "sma50": 1952.23
+      "rsi": 70.93,
+      "macdLine": 68.03,
+      "signalLine": 56.85,
+      "histogram": 11.18,
+      "ema20": 2076.78,
+      "sma50": 1952.48
     },
     "history": [
       {
@@ -6370,12 +6370,12 @@
       {
         "date": "2026-12-04",
         "open": 2164,
-        "high": 2217,
+        "high": 2224.8,
         "low": 2157.7,
-        "close": 2194.4,
-        "volume": 1652808,
-        "ema20": 2075.58,
-        "sma50": 1952.23
+        "close": 2207,
+        "volume": 3149128,
+        "ema20": 2076.78,
+        "sma50": 1952.48
       }
     ]
   },
@@ -6384,25 +6384,25 @@
     "name": "Power Grid Corp of India Ltd.",
     "sector": "Energy & Utilities",
     "indexGroup": "Nifty 50",
-    "price": 263.65,
-    "change": -1.35,
-    "changePercent": -0.51,
-    "volume": 1641875,
+    "price": 261.55,
+    "change": -3.45,
+    "changePercent": -1.3,
+    "volume": 8462697,
     "high24h": 266,
-    "low24h": 262.85,
+    "low24h": 261.55,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 263.65,
-    "targetPrice": 237.28,
-    "stopLoss": 276.83,
+    "entryPrice": 261.55,
+    "targetPrice": 235.4,
+    "stopLoss": 274.63,
     "indicators": {
-      "rsi": 50.05,
-      "macdLine": 2.53,
-      "signalLine": 2.7,
-      "histogram": -0.17,
-      "ema20": 264.69,
-      "sma50": 259.36
+      "rsi": 48.06,
+      "macdLine": 2.36,
+      "signalLine": 2.67,
+      "histogram": -0.31,
+      "ema20": 264.49,
+      "sma50": 259.32
     },
     "history": [
       {
@@ -7009,11 +7009,11 @@
         "date": "2026-12-04",
         "open": 265.9,
         "high": 266,
-        "low": 262.85,
-        "close": 263.65,
-        "volume": 1641875,
-        "ema20": 264.69,
-        "sma50": 259.36
+        "low": 261.55,
+        "close": 261.55,
+        "volume": 8462697,
+        "ema20": 264.49,
+        "sma50": 259.32
       }
     ]
   },
@@ -7022,25 +7022,25 @@
     "name": "NTPC Ltd.",
     "sector": "Energy & Utilities",
     "indexGroup": "Nifty 50",
-    "price": 324.65,
-    "change": -1.65,
-    "changePercent": -0.51,
-    "volume": 1767214,
+    "price": 322,
+    "change": -4.3,
+    "changePercent": -1.32,
+    "volume": 10112130,
     "high24h": 326.35,
-    "low24h": 322.55,
-    "signal": "BUY",
-    "signalStrength": 75,
-    "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 324.65,
-    "targetPrice": 357.12,
-    "stopLoss": 308.42,
+    "low24h": 321.4,
+    "signal": "HOLD",
+    "signalStrength": 50,
+    "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
+    "entryPrice": 322,
+    "targetPrice": 347.76,
+    "stopLoss": 309.12,
     "indicators": {
-      "rsi": 53.02,
-      "macdLine": 2.24,
-      "signalLine": 1.87,
-      "histogram": 0.37,
-      "ema20": 322.42,
-      "sma50": 318.14
+      "rsi": 50.5,
+      "macdLine": 2.03,
+      "signalLine": 1.83,
+      "histogram": 0.2,
+      "ema20": 322.17,
+      "sma50": 318.09
     },
     "history": [
       {
@@ -7647,11 +7647,11 @@
         "date": "2026-12-04",
         "open": 326.3,
         "high": 326.35,
-        "low": 322.55,
-        "close": 324.65,
-        "volume": 1767214,
-        "ema20": 322.42,
-        "sma50": 318.14
+        "low": 321.4,
+        "close": 322,
+        "volume": 10112130,
+        "ema20": 322.17,
+        "sma50": 318.09
       }
     ]
   },
@@ -7660,25 +7660,25 @@
     "name": "Oil & Natural Gas Corp Ltd.",
     "sector": "Energy & Utilities",
     "indexGroup": "Nifty 50",
-    "price": 221.59,
-    "change": -1.85,
-    "changePercent": -0.83,
-    "volume": 1610584,
+    "price": 222.13,
+    "change": -1.31,
+    "changePercent": -0.59,
+    "volume": 6512522,
     "high24h": 223.25,
-    "low24h": 220.71,
+    "low24h": 220.66,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 221.59,
-    "targetPrice": 199.43,
-    "stopLoss": 232.67,
+    "entryPrice": 222.13,
+    "targetPrice": 199.92,
+    "stopLoss": 233.24,
     "indicators": {
-      "rsi": 42.89,
-      "macdLine": -1.61,
+      "rsi": 43.76,
+      "macdLine": -1.57,
       "signalLine": -1.35,
-      "histogram": -0.26,
-      "ema20": 224.5,
-      "sma50": 226.6
+      "histogram": -0.22,
+      "ema20": 224.55,
+      "sma50": 226.61
     },
     "history": [
       {
@@ -8285,11 +8285,11 @@
         "date": "2026-12-04",
         "open": 223.25,
         "high": 223.25,
-        "low": 220.71,
-        "close": 221.59,
-        "volume": 1610584,
-        "ema20": 224.5,
-        "sma50": 226.6
+        "low": 220.66,
+        "close": 222.13,
+        "volume": 6512522,
+        "ema20": 224.55,
+        "sma50": 226.61
       }
     ]
   },
@@ -8298,25 +8298,25 @@
     "name": "JSW Steel Ltd.",
     "sector": "Metals & Mining",
     "indexGroup": "Nifty 50",
-    "price": 1305,
-    "change": -13.3,
-    "changePercent": -1.01,
-    "volume": 153855,
+    "price": 1303.6,
+    "change": -14.7,
+    "changePercent": -1.12,
+    "volume": 782564,
     "high24h": 1317.7,
-    "low24h": 1301.2,
+    "low24h": 1293.2,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 1305,
-    "targetPrice": 1174.5,
-    "stopLoss": 1370.25,
+    "entryPrice": 1303.6,
+    "targetPrice": 1173.24,
+    "stopLoss": 1368.78,
     "indicators": {
-      "rsi": 48.14,
-      "macdLine": 8.95,
-      "signalLine": 13.83,
-      "histogram": -4.88,
-      "ema20": 1315.3,
-      "sma50": 1277.32
+      "rsi": 47.75,
+      "macdLine": 8.84,
+      "signalLine": 13.81,
+      "histogram": -4.97,
+      "ema20": 1315.16,
+      "sma50": 1277.29
     },
     "history": [
       {
@@ -8923,11 +8923,11 @@
         "date": "2026-12-04",
         "open": 1317.1,
         "high": 1317.7,
-        "low": 1301.2,
-        "close": 1305,
-        "volume": 153855,
-        "ema20": 1315.3,
-        "sma50": 1277.32
+        "low": 1293.2,
+        "close": 1303.6,
+        "volume": 782564,
+        "ema20": 1315.16,
+        "sma50": 1277.29
       }
     ]
   },
@@ -8936,25 +8936,25 @@
     "name": "Titan Company Ltd.",
     "sector": "Consumer Goods",
     "indexGroup": "Nifty 50",
-    "price": 4581.5,
-    "change": -30.9,
-    "changePercent": -0.67,
-    "volume": 168951,
+    "price": 4575,
+    "change": -37.4,
+    "changePercent": -0.81,
+    "volume": 776450,
     "high24h": 4645,
-    "low24h": 4568.8,
+    "low24h": 4560,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 4581.5,
-    "targetPrice": 4123.35,
-    "stopLoss": 4810.57,
+    "entryPrice": 4575,
+    "targetPrice": 4117.5,
+    "stopLoss": 4803.75,
     "indicators": {
-      "rsi": 43.52,
-      "macdLine": -8.55,
-      "signalLine": 14.49,
-      "histogram": -23.04,
-      "ema20": 4673.42,
-      "sma50": 4620.6
+      "rsi": 43.17,
+      "macdLine": -9.07,
+      "signalLine": 14.39,
+      "histogram": -23.45,
+      "ema20": 4672.8,
+      "sma50": 4620.47
     },
     "history": [
       {
@@ -9561,11 +9561,11 @@
         "date": "2026-12-04",
         "open": 4639.9,
         "high": 4645,
-        "low": 4568.8,
-        "close": 4581.5,
-        "volume": 168951,
-        "ema20": 4673.42,
-        "sma50": 4620.6
+        "low": 4560,
+        "close": 4575,
+        "volume": 776450,
+        "ema20": 4672.8,
+        "sma50": 4620.47
       }
     ]
   },
@@ -9574,25 +9574,25 @@
     "name": "Kotak Mahindra Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 527.05,
-    "change": 9.7,
-    "changePercent": 1.87,
-    "volume": 6160689,
-    "high24h": 531.3,
+    "price": 529.95,
+    "change": 12.6,
+    "changePercent": 2.44,
+    "volume": 21993253,
+    "high24h": 537.05,
     "low24h": 514,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 527.05,
-    "targetPrice": 579.75,
-    "stopLoss": 500.7,
+    "entryPrice": 529.95,
+    "targetPrice": 582.95,
+    "stopLoss": 503.45,
     "indicators": {
-      "rsi": 71.89,
-      "macdLine": 17.23,
-      "signalLine": 16.89,
-      "histogram": 0.35,
-      "ema20": 499.8,
-      "sma50": 460.93
+      "rsi": 72.8,
+      "macdLine": 17.46,
+      "signalLine": 16.93,
+      "histogram": 0.53,
+      "ema20": 500.08,
+      "sma50": 460.99
     },
     "history": [
       {
@@ -10198,12 +10198,12 @@
       {
         "date": "2026-12-04",
         "open": 519.35,
-        "high": 531.3,
+        "high": 537.05,
         "low": 514,
-        "close": 527.05,
-        "volume": 6160689,
-        "ema20": 499.8,
-        "sma50": 460.93
+        "close": 529.95,
+        "volume": 21993253,
+        "ema20": 500.08,
+        "sma50": 460.99
       }
     ]
   },
@@ -10212,25 +10212,25 @@
     "name": "Axis Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 1446,
-    "change": 38.5,
-    "changePercent": 2.74,
-    "volume": 4235428,
-    "high24h": 1452.7,
+    "price": 1443,
+    "change": 35.5,
+    "changePercent": 2.52,
+    "volume": 12956047,
+    "high24h": 1462.7,
     "low24h": 1400,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 1446,
-    "targetPrice": 1590.6,
-    "stopLoss": 1373.7,
+    "entryPrice": 1443,
+    "targetPrice": 1587.3,
+    "stopLoss": 1370.85,
     "indicators": {
-      "rsi": 67.53,
-      "macdLine": 40.45,
-      "signalLine": 38.55,
-      "histogram": 1.9,
-      "ema20": 1371.54,
-      "sma50": 1289.16
+      "rsi": 67.18,
+      "macdLine": 40.21,
+      "signalLine": 38.51,
+      "histogram": 1.71,
+      "ema20": 1371.25,
+      "sma50": 1289.1
     },
     "history": [
       {
@@ -10836,12 +10836,12 @@
       {
         "date": "2026-12-04",
         "open": 1411.8,
-        "high": 1452.7,
+        "high": 1462.7,
         "low": 1400,
-        "close": 1446,
-        "volume": 4235428,
-        "ema20": 1371.54,
-        "sma50": 1289.16
+        "close": 1443,
+        "volume": 12956047,
+        "ema20": 1371.25,
+        "sma50": 1289.1
       }
     ]
   },
@@ -10850,25 +10850,25 @@
     "name": "IndusInd Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 914.25,
-    "change": -11.75,
-    "changePercent": -1.27,
-    "volume": 645044,
-    "high24h": 923,
-    "low24h": 905.3,
+    "price": 919.35,
+    "change": -6.65,
+    "changePercent": -0.72,
+    "volume": 3489311,
+    "high24h": 924.35,
+    "low24h": 895.4,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 914.25,
-    "targetPrice": 822.83,
-    "stopLoss": 959.96,
+    "entryPrice": 919.35,
+    "targetPrice": 827.42,
+    "stopLoss": 965.32,
     "indicators": {
-      "rsi": 47.4,
-      "macdLine": 12.03,
-      "signalLine": 15.58,
-      "histogram": -3.54,
-      "ema20": 929.81,
-      "sma50": 899.23
+      "rsi": 48.45,
+      "macdLine": 12.44,
+      "signalLine": 15.66,
+      "histogram": -3.22,
+      "ema20": 930.29,
+      "sma50": 899.33
     },
     "history": [
       {
@@ -11474,12 +11474,12 @@
       {
         "date": "2026-12-04",
         "open": 923,
-        "high": 923,
-        "low": 905.3,
-        "close": 914.25,
-        "volume": 645044,
-        "ema20": 929.81,
-        "sma50": 899.23
+        "high": 924.35,
+        "low": 895.4,
+        "close": 919.35,
+        "volume": 3489311,
+        "ema20": 930.29,
+        "sma50": 899.33
       }
     ]
   },
@@ -11488,25 +11488,25 @@
     "name": "Punjab National Bank",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 148.5,
-    "change": 2.8,
-    "changePercent": 1.92,
-    "volume": 9007357,
-    "high24h": 148.9,
+    "price": 149.1,
+    "change": 3.4,
+    "changePercent": 2.33,
+    "volume": 36150269,
+    "high24h": 150.9,
     "low24h": 144.73,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 148.5,
-    "targetPrice": 160.38,
-    "stopLoss": 142.56,
+    "entryPrice": 149.1,
+    "targetPrice": 161.03,
+    "stopLoss": 143.14,
     "indicators": {
-      "rsi": 63.52,
-      "macdLine": 6.06,
-      "signalLine": 6.97,
-      "histogram": -0.91,
-      "ema20": 143.63,
-      "sma50": 128.61
+      "rsi": 64.2,
+      "macdLine": 6.11,
+      "signalLine": 6.98,
+      "histogram": -0.87,
+      "ema20": 143.69,
+      "sma50": 128.63
     },
     "history": [
       {
@@ -12112,12 +12112,12 @@
       {
         "date": "2026-12-04",
         "open": 145.95,
-        "high": 148.9,
+        "high": 150.9,
         "low": 144.73,
-        "close": 148.5,
-        "volume": 9007357,
-        "ema20": 143.63,
-        "sma50": 128.61
+        "close": 149.1,
+        "volume": 36150269,
+        "ema20": 143.69,
+        "sma50": 128.63
       }
     ]
   },
@@ -12126,25 +12126,25 @@
     "name": "Bank of Baroda",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 280.3,
-    "change": 2.35,
-    "changePercent": 0.85,
-    "volume": 5815429,
-    "high24h": 281.55,
+    "price": 289,
+    "change": 12.15,
+    "changePercent": 4.39,
+    "volume": 25974522,
+    "high24h": 290.4,
     "low24h": 272.9,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 280.3,
-    "targetPrice": 302.72,
-    "stopLoss": 269.09,
+    "entryPrice": 289,
+    "targetPrice": 312.12,
+    "stopLoss": 277.44,
     "indicators": {
-      "rsi": 63.89,
-      "macdLine": 9.1,
-      "signalLine": 9.84,
-      "histogram": -0.74,
-      "ema20": 270.61,
-      "sma50": 249.48
+      "rsi": 68.71,
+      "macdLine": 9.25,
+      "signalLine": 9.68,
+      "histogram": -0.43,
+      "ema20": 272.07,
+      "sma50": 250.52
     },
     "history": [
       {
@@ -12738,14 +12738,24 @@
         "sma50": 248.58
       },
       {
+        "date": "2026-12-03",
+        "open": 277.3,
+        "high": 278.25,
+        "low": 273.05,
+        "close": 276.85,
+        "volume": 10649486,
+        "ema20": 270.29,
+        "sma50": 249.42
+      },
+      {
         "date": "2026-12-04",
         "open": 276.8,
-        "high": 281.55,
+        "high": 290.4,
         "low": 272.9,
-        "close": 280.3,
-        "volume": 5815429,
-        "ema20": 270.61,
-        "sma50": 249.48
+        "close": 289,
+        "volume": 25974522,
+        "ema20": 272.07,
+        "sma50": 250.52
       }
     ]
   },
@@ -12754,25 +12764,25 @@
     "name": "Federal Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 352.6,
-    "change": 3.6,
-    "changePercent": 1.03,
-    "volume": 2359854,
-    "high24h": 353,
+    "price": 355.9,
+    "change": 6.9,
+    "changePercent": 1.98,
+    "volume": 11870005,
+    "high24h": 356.8,
     "low24h": 343.65,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 352.6,
-    "targetPrice": 317.34,
-    "stopLoss": 370.23,
+    "entryPrice": 355.9,
+    "targetPrice": 320.31,
+    "stopLoss": 373.69,
     "indicators": {
-      "rsi": 48.98,
-      "macdLine": 3.66,
-      "signalLine": 5.57,
-      "histogram": -1.91,
-      "ema20": 356.2,
-      "sma50": 342.93
+      "rsi": 50.89,
+      "macdLine": 3.92,
+      "signalLine": 5.62,
+      "histogram": -1.7,
+      "ema20": 356.51,
+      "sma50": 343
     },
     "history": [
       {
@@ -13378,12 +13388,12 @@
       {
         "date": "2026-12-04",
         "open": 349,
-        "high": 353,
+        "high": 356.8,
         "low": 343.65,
-        "close": 352.6,
-        "volume": 2359854,
-        "ema20": 356.2,
-        "sma50": 342.93
+        "close": 355.9,
+        "volume": 11870005,
+        "ema20": 356.51,
+        "sma50": 343
       }
     ]
   },
@@ -13392,25 +13402,25 @@
     "name": "IDFC First Bank Ltd.",
     "sector": "Financial Services",
     "indexGroup": "Nifty Bank",
-    "price": 86.87,
-    "change": 1.44,
-    "changePercent": 1.69,
-    "volume": 17523601,
-    "high24h": 87.29,
+    "price": 86.5,
+    "change": 1.07,
+    "changePercent": 1.25,
+    "volume": 63821915,
+    "high24h": 88.65,
     "low24h": 84.17,
     "signal": "BUY",
     "signalStrength": 75,
     "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 86.87,
-    "targetPrice": 95.56,
-    "stopLoss": 82.53,
+    "entryPrice": 86.5,
+    "targetPrice": 95.15,
+    "stopLoss": 82.17,
     "indicators": {
-      "rsi": 59.93,
-      "macdLine": 2.39,
+      "rsi": 59.15,
+      "macdLine": 2.36,
       "signalLine": 2.19,
-      "histogram": 0.2,
-      "ema20": 84.2,
-      "sma50": 80.36
+      "histogram": 0.18,
+      "ema20": 84.17,
+      "sma50": 80.35
     },
     "history": [
       {
@@ -14016,12 +14026,12 @@
       {
         "date": "2026-12-04",
         "open": 86.55,
-        "high": 87.29,
+        "high": 88.65,
         "low": 84.17,
-        "close": 86.87,
-        "volume": 17523601,
-        "ema20": 84.2,
-        "sma50": 80.36
+        "close": 86.5,
+        "volume": 63821915,
+        "ema20": 84.17,
+        "sma50": 80.35
       }
     ]
   },
@@ -14030,25 +14040,25 @@
     "name": "Wipro Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty IT",
-    "price": 192.91,
-    "change": 2.36,
-    "changePercent": 1.24,
-    "volume": 4950805,
-    "high24h": 193.81,
+    "price": 195.49,
+    "change": 4.94,
+    "changePercent": 2.59,
+    "volume": 13644433,
+    "high24h": 195.49,
     "low24h": 191.5,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 192.91,
-    "targetPrice": 208.34,
-    "stopLoss": 185.19,
+    "entryPrice": 195.49,
+    "targetPrice": 211.13,
+    "stopLoss": 187.67,
     "indicators": {
-      "rsi": 54.16,
-      "macdLine": 2.02,
-      "signalLine": 2.57,
-      "histogram": -0.55,
-      "ema20": 191.11,
-      "sma50": 182.04
+      "rsi": 57.11,
+      "macdLine": 2.23,
+      "signalLine": 2.61,
+      "histogram": -0.38,
+      "ema20": 191.36,
+      "sma50": 182.09
     },
     "history": [
       {
@@ -14654,12 +14664,12 @@
       {
         "date": "2026-12-04",
         "open": 192,
-        "high": 193.81,
+        "high": 195.49,
         "low": 191.5,
-        "close": 192.91,
-        "volume": 4950805,
-        "ema20": 191.11,
-        "sma50": 182.04
+        "close": 195.49,
+        "volume": 13644433,
+        "ema20": 191.36,
+        "sma50": 182.09
       }
     ]
   },
@@ -14668,25 +14678,25 @@
     "name": "HCL Technologies Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty IT",
-    "price": 1428.8,
-    "change": 50.3,
-    "changePercent": 3.65,
-    "volume": 1998362,
-    "high24h": 1435,
+    "price": 1438.8,
+    "change": 60.3,
+    "changePercent": 4.37,
+    "volume": 5107396,
+    "high24h": 1441,
     "low24h": 1392.3,
-    "signal": "HOLD",
-    "signalStrength": 50,
-    "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 1428.8,
-    "targetPrice": 1543.1,
-    "stopLoss": 1371.65,
+    "signal": "BUY",
+    "signalStrength": 75,
+    "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
+    "entryPrice": 1438.8,
+    "targetPrice": 1582.68,
+    "stopLoss": 1366.86,
     "indicators": {
-      "rsi": 56.47,
-      "macdLine": 13.83,
-      "signalLine": 14.06,
-      "histogram": -0.23,
-      "ema20": 1396.28,
-      "sma50": 1349.48
+      "rsi": 57.76,
+      "macdLine": 14.62,
+      "signalLine": 14.22,
+      "histogram": 0.41,
+      "ema20": 1397.23,
+      "sma50": 1349.68
     },
     "history": [
       {
@@ -15292,12 +15302,12 @@
       {
         "date": "2026-12-04",
         "open": 1392.3,
-        "high": 1435,
+        "high": 1441,
         "low": 1392.3,
-        "close": 1428.8,
-        "volume": 1998362,
-        "ema20": 1396.28,
-        "sma50": 1349.48
+        "close": 1438.8,
+        "volume": 5107396,
+        "ema20": 1397.23,
+        "sma50": 1349.68
       }
     ]
   },
@@ -15306,25 +15316,25 @@
     "name": "Tech Mahindra Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty IT",
-    "price": 920,
-    "change": 24,
-    "changePercent": 2.68,
-    "volume": 2209402,
-    "high24h": 924.8,
+    "price": 913.9,
+    "change": 17.9,
+    "changePercent": 2,
+    "volume": 5689918,
+    "high24h": 925,
     "low24h": 904,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 920,
-    "targetPrice": 993.6,
-    "stopLoss": 883.2,
+    "entryPrice": 913.9,
+    "targetPrice": 987.01,
+    "stopLoss": 877.34,
     "indicators": {
-      "rsi": 56.89,
-      "macdLine": 14.77,
-      "signalLine": 15.66,
-      "histogram": -0.89,
-      "ema20": 898.88,
-      "sma50": 854.01
+      "rsi": 55.68,
+      "macdLine": 14.28,
+      "signalLine": 15.56,
+      "histogram": -1.28,
+      "ema20": 898.3,
+      "sma50": 853.89
     },
     "history": [
       {
@@ -15930,12 +15940,12 @@
       {
         "date": "2026-12-04",
         "open": 907.25,
-        "high": 924.8,
+        "high": 925,
         "low": 904,
-        "close": 920,
-        "volume": 2209402,
-        "ema20": 898.88,
-        "sma50": 854.01
+        "close": 913.9,
+        "volume": 5689918,
+        "ema20": 898.3,
+        "sma50": 853.89
       }
     ]
   },
@@ -15944,25 +15954,25 @@
     "name": "L&T Technology Services Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty IT",
-    "price": 4355.4,
-    "change": -4,
-    "changePercent": -0.09,
-    "volume": 33150,
+    "price": 4336.3,
+    "change": -22.5,
+    "changePercent": -0.52,
+    "volume": 96188,
     "high24h": 4399.9,
     "low24h": 4304.2,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 4355.4,
-    "targetPrice": 4703.83,
-    "stopLoss": 4181.18,
+    "entryPrice": 4336.3,
+    "targetPrice": 4683.2,
+    "stopLoss": 4162.85,
     "indicators": {
-      "rsi": 62.77,
-      "macdLine": 121.02,
-      "signalLine": 125.04,
-      "histogram": -4.02,
-      "ema20": 4209.44,
-      "sma50": 3845.16
+      "rsi": 61.3,
+      "macdLine": 117.07,
+      "signalLine": 123.49,
+      "histogram": -6.42,
+      "ema20": 4221.81,
+      "sma50": 3865.82
     },
     "history": [
       {
@@ -16556,14 +16566,24 @@
         "sma50": 3825
       },
       {
+        "date": "2026-12-03",
+        "open": 4405,
+        "high": 4427.6,
+        "low": 4350,
+        "close": 4358.8,
+        "volume": 135786,
+        "ema20": 4209.76,
+        "sma50": 3845.23
+      },
+      {
         "date": "2026-12-04",
         "open": 4399.9,
         "high": 4399.9,
         "low": 4304.2,
-        "close": 4355.4,
-        "volume": 33150,
-        "ema20": 4209.44,
-        "sma50": 3845.16
+        "close": 4336.3,
+        "volume": 96188,
+        "ema20": 4221.81,
+        "sma50": 3865.82
       }
     ]
   },
@@ -16572,25 +16592,25 @@
     "name": "Coforge Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty IT",
-    "price": 2098.7,
-    "change": 33.7,
-    "changePercent": 1.63,
-    "volume": 1511976,
-    "high24h": 2120,
+    "price": 2122,
+    "change": 57,
+    "changePercent": 2.76,
+    "volume": 3103798,
+    "high24h": 2123.7,
     "low24h": 2069.9,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 2098.7,
-    "targetPrice": 2266.6,
-    "stopLoss": 2014.75,
+    "entryPrice": 2122,
+    "targetPrice": 2291.76,
+    "stopLoss": 2037.12,
     "indicators": {
-      "rsi": 57.11,
-      "macdLine": 28.19,
-      "signalLine": 31.39,
-      "histogram": -3.21,
-      "ema20": 2052.96,
-      "sma50": 1961.53
+      "rsi": 59.29,
+      "macdLine": 30.05,
+      "signalLine": 31.77,
+      "histogram": -1.72,
+      "ema20": 2055.18,
+      "sma50": 1961.99
     },
     "history": [
       {
@@ -17196,12 +17216,12 @@
       {
         "date": "2026-12-04",
         "open": 2076,
-        "high": 2120,
+        "high": 2123.7,
         "low": 2069.9,
-        "close": 2098.7,
-        "volume": 1511976,
-        "ema20": 2052.96,
-        "sma50": 1961.53
+        "close": 2122,
+        "volume": 3103798,
+        "ema20": 2055.18,
+        "sma50": 1961.99
       }
     ]
   },
@@ -17210,25 +17230,25 @@
     "name": "Persistent Systems Ltd.",
     "sector": "Information Technology",
     "indexGroup": "Nifty IT",
-    "price": 6185,
-    "change": 37,
-    "changePercent": 0.6,
-    "volume": 100444,
+    "price": 6160,
+    "change": 12,
+    "changePercent": 0.2,
+    "volume": 267146,
     "high24h": 6239.5,
-    "low24h": 6166,
+    "low24h": 6144.5,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 6185,
-    "targetPrice": 6679.8,
-    "stopLoss": 5937.6,
+    "entryPrice": 6160,
+    "targetPrice": 6652.8,
+    "stopLoss": 5913.6,
     "indicators": {
-      "rsi": 55.26,
-      "macdLine": 102.71,
-      "signalLine": 107.87,
-      "histogram": -5.17,
-      "ema20": 6114.31,
-      "sma50": 5845.19
+      "rsi": 54.31,
+      "macdLine": 100.71,
+      "signalLine": 107.48,
+      "histogram": -6.76,
+      "ema20": 6111.93,
+      "sma50": 5844.69
     },
     "history": [
       {
@@ -17835,11 +17855,11 @@
         "date": "2026-12-04",
         "open": 6190,
         "high": 6239.5,
-        "low": 6166,
-        "close": 6185,
-        "volume": 100444,
-        "ema20": 6114.31,
-        "sma50": 5845.19
+        "low": 6144.5,
+        "close": 6160,
+        "volume": 267146,
+        "ema20": 6111.93,
+        "sma50": 5844.69
       }
     ]
   },
@@ -17848,25 +17868,25 @@
     "name": "Maruti Suzuki India Ltd.",
     "sector": "Automobile",
     "indexGroup": "Nifty Auto",
-    "price": 13495,
-    "change": -95,
-    "changePercent": -0.7,
-    "volume": 112772,
-    "high24h": 13579,
+    "price": 13521,
+    "change": -69,
+    "changePercent": -0.51,
+    "volume": 322512,
+    "high24h": 13624,
     "low24h": 13400,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 13495,
-    "targetPrice": 14574.6,
-    "stopLoss": 12955.2,
+    "entryPrice": 13521,
+    "targetPrice": 14602.68,
+    "stopLoss": 12980.16,
     "indicators": {
-      "rsi": 58.74,
-      "macdLine": 430.47,
-      "signalLine": 470.5,
-      "histogram": -40.02,
-      "ema20": 13268.93,
-      "sma50": 12286.78
+      "rsi": 59.34,
+      "macdLine": 432.55,
+      "signalLine": 470.91,
+      "histogram": -38.36,
+      "ema20": 13271.41,
+      "sma50": 12287.3
     },
     "history": [
       {
@@ -18472,12 +18492,12 @@
       {
         "date": "2026-12-04",
         "open": 13579,
-        "high": 13579,
+        "high": 13624,
         "low": 13400,
-        "close": 13495,
-        "volume": 112772,
-        "ema20": 13268.93,
-        "sma50": 12286.78
+        "close": 13521,
+        "volume": 322512,
+        "ema20": 13271.41,
+        "sma50": 12287.3
       }
     ]
   },
@@ -18486,25 +18506,25 @@
     "name": "Mahindra & Mahindra Ltd.",
     "sector": "Automobile",
     "indexGroup": "Nifty Auto",
-    "price": 3396.2,
-    "change": 5.2,
-    "changePercent": 0.15,
-    "volume": 386825,
+    "price": 3385,
+    "change": -6,
+    "changePercent": -0.18,
+    "volume": 1043550,
     "high24h": 3444,
     "low24h": 3365.2,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 3396.2,
-    "targetPrice": 3667.9,
-    "stopLoss": 3260.35,
+    "entryPrice": 3385,
+    "targetPrice": 3655.8,
+    "stopLoss": 3249.6,
     "indicators": {
-      "rsi": 57.3,
-      "macdLine": 99.06,
-      "signalLine": 119.28,
-      "histogram": -20.22,
-      "ema20": 3355.5,
-      "sma50": 3097.21
+      "rsi": 56.42,
+      "macdLine": 98.17,
+      "signalLine": 119.1,
+      "histogram": -20.94,
+      "ema20": 3354.43,
+      "sma50": 3096.99
     },
     "history": [
       {
@@ -19112,10 +19132,10 @@
         "open": 3404.9,
         "high": 3444,
         "low": 3365.2,
-        "close": 3396.2,
-        "volume": 386825,
-        "ema20": 3355.5,
-        "sma50": 3097.21
+        "close": 3385,
+        "volume": 1043550,
+        "ema20": 3354.43,
+        "sma50": 3096.99
       }
     ]
   },
@@ -19124,25 +19144,25 @@
     "name": "Bajaj Auto Ltd.",
     "sector": "Automobile",
     "indexGroup": "Nifty Auto",
-    "price": 10049,
-    "change": -121,
-    "changePercent": -1.19,
-    "volume": 65331,
+    "price": 10027,
+    "change": -143,
+    "changePercent": -1.41,
+    "volume": 272657,
     "high24h": 10200,
-    "low24h": 10015,
+    "low24h": 9967,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 10049,
-    "targetPrice": 9044.1,
-    "stopLoss": 10551.45,
+    "entryPrice": 10027,
+    "targetPrice": 9024.3,
+    "stopLoss": 10528.35,
     "indicators": {
-      "rsi": 35.8,
-      "macdLine": -104.88,
-      "signalLine": -26.17,
-      "histogram": -78.72,
-      "ema20": 10510.33,
-      "sma50": 10515.2
+      "rsi": 35.4,
+      "macdLine": -106.64,
+      "signalLine": -26.52,
+      "histogram": -80.12,
+      "ema20": 10508.23,
+      "sma50": 10514.76
     },
     "history": [
       {
@@ -19749,11 +19769,11 @@
         "date": "2026-12-04",
         "open": 10200,
         "high": 10200,
-        "low": 10015,
-        "close": 10049,
-        "volume": 65331,
-        "ema20": 10510.33,
-        "sma50": 10515.2
+        "low": 9967,
+        "close": 10027,
+        "volume": 272657,
+        "ema20": 10508.23,
+        "sma50": 10514.76
       }
     ]
   },
@@ -19762,25 +19782,25 @@
     "name": "Hero MotoCorp Ltd.",
     "sector": "Automobile",
     "indexGroup": "Nifty Auto",
-    "price": 5310.5,
-    "change": -41.5,
-    "changePercent": -0.78,
-    "volume": 114270,
-    "high24h": 5360,
+    "price": 5413,
+    "change": 53,
+    "changePercent": 0.99,
+    "volume": 898423,
+    "high24h": 5413,
     "low24h": 5285,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 5310.5,
-    "targetPrice": 4779.45,
-    "stopLoss": 5576.03,
+    "entryPrice": 5413,
+    "targetPrice": 4871.7,
+    "stopLoss": 5683.65,
     "indicators": {
-      "rsi": 45.05,
-      "macdLine": 61.36,
-      "signalLine": 87.12,
-      "histogram": -25.76,
-      "ema20": 5455.17,
-      "sma50": 5295.71
+      "rsi": 49.4,
+      "macdLine": 53.8,
+      "signalLine": 81.08,
+      "histogram": -27.29,
+      "ema20": 5455.42,
+      "sma50": 5296.58
     },
     "history": [
       {
@@ -20374,14 +20394,24 @@
         "sma50": 5295.21
       },
       {
+        "date": "2026-12-03",
+        "open": 5374.5,
+        "high": 5422,
+        "low": 5308,
+        "close": 5360,
+        "volume": 662735,
+        "ema20": 5459.88,
+        "sma50": 5296.7
+      },
+      {
         "date": "2026-12-04",
         "open": 5355,
-        "high": 5360,
+        "high": 5413,
         "low": 5285,
-        "close": 5310.5,
-        "volume": 114270,
-        "ema20": 5455.17,
-        "sma50": 5295.71
+        "close": 5413,
+        "volume": 898423,
+        "ema20": 5455.42,
+        "sma50": 5296.58
       }
     ]
   },
@@ -20390,25 +20420,25 @@
     "name": "Eicher Motors Ltd.",
     "sector": "Automobile",
     "indexGroup": "Nifty Auto",
-    "price": 8081,
-    "change": -19,
-    "changePercent": -0.23,
-    "volume": 80619,
+    "price": 8100,
+    "change": -72,
+    "changePercent": -0.88,
+    "volume": 346982,
     "high24h": 8167.5,
     "low24h": 8055,
-    "signal": "BUY",
-    "signalStrength": 75,
-    "signalReason": "Accumulate / BUY: Bullish EMA crossover. Price action shows solid upward momentum above key moving averages.",
-    "entryPrice": 8081,
-    "targetPrice": 8889.1,
-    "stopLoss": 7676.95,
+    "signal": "HOLD",
+    "signalStrength": 50,
+    "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
+    "entryPrice": 8100,
+    "targetPrice": 8748,
+    "stopLoss": 7776,
     "indicators": {
-      "rsi": 61.43,
-      "macdLine": 197.88,
-      "signalLine": 195.38,
-      "histogram": 2.5,
-      "ema20": 7883.64,
-      "sma50": 7463.48
+      "rsi": 60.87,
+      "macdLine": 196.29,
+      "signalLine": 196.72,
+      "histogram": -0.43,
+      "ema20": 7912.09,
+      "sma50": 7477.05
     },
     "history": [
       {
@@ -21002,14 +21032,24 @@
         "sma50": 7452.18
       },
       {
+        "date": "2026-12-03",
+        "open": 8100,
+        "high": 8172,
+        "low": 8051,
+        "close": 8172,
+        "volume": 421147,
+        "ema20": 7892.31,
+        "sma50": 7465.3
+      },
+      {
         "date": "2026-12-04",
         "open": 8160,
         "high": 8167.5,
         "low": 8055,
-        "close": 8081,
-        "volume": 80619,
-        "ema20": 7883.64,
-        "sma50": 7463.48
+        "close": 8100,
+        "volume": 346982,
+        "ema20": 7912.09,
+        "sma50": 7477.05
       }
     ]
   },
@@ -21018,25 +21058,25 @@
     "name": "TVS Motor Company Ltd.",
     "sector": "Automobile",
     "indexGroup": "Nifty Auto",
-    "price": 4386.1,
-    "change": -3.9,
-    "changePercent": -0.09,
-    "volume": 116177,
+    "price": 4375,
+    "change": -15,
+    "changePercent": -0.34,
+    "volume": 446134,
     "high24h": 4417.6,
-    "low24h": 4360.6,
+    "low24h": 4355.1,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 4386.1,
-    "targetPrice": 3947.49,
-    "stopLoss": 4605.41,
+    "entryPrice": 4375,
+    "targetPrice": 3937.5,
+    "stopLoss": 4593.75,
     "indicators": {
-      "rsi": 49.07,
-      "macdLine": 52.14,
-      "signalLine": 84.6,
-      "histogram": -32.46,
-      "ema20": 4434.31,
-      "sma50": 4241.45
+      "rsi": 48.48,
+      "macdLine": 51.25,
+      "signalLine": 84.42,
+      "histogram": -33.17,
+      "ema20": 4433.26,
+      "sma50": 4241.22
     },
     "history": [
       {
@@ -21643,11 +21683,11 @@
         "date": "2026-12-04",
         "open": 4409,
         "high": 4417.6,
-        "low": 4360.6,
-        "close": 4386.1,
-        "volume": 116177,
-        "ema20": 4434.31,
-        "sma50": 4241.45
+        "low": 4355.1,
+        "close": 4375,
+        "volume": 446134,
+        "ema20": 4433.26,
+        "sma50": 4241.22
       }
     ]
   },
@@ -21656,25 +21696,25 @@
     "name": "Tata Steel Ltd.",
     "sector": "Metals & Mining",
     "indexGroup": "Nifty Metal",
-    "price": 159.87,
-    "change": -1.13,
-    "changePercent": -0.7,
-    "volume": 9088875,
-    "high24h": 161.32,
+    "price": 161.9,
+    "change": 0.9,
+    "changePercent": 0.56,
+    "volume": 28306153,
+    "high24h": 161.9,
     "low24h": 158.77,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 159.87,
-    "targetPrice": 143.88,
-    "stopLoss": 167.86,
+    "entryPrice": 161.9,
+    "targetPrice": 145.71,
+    "stopLoss": 170,
     "indicators": {
-      "rsi": 33.61,
-      "macdLine": -4.83,
-      "signalLine": -3.26,
-      "histogram": -1.58,
-      "ema20": 169.44,
-      "sma50": 175.76
+      "rsi": 36.23,
+      "macdLine": -4.67,
+      "signalLine": -3.22,
+      "histogram": -1.45,
+      "ema20": 169.63,
+      "sma50": 175.8
     },
     "history": [
       {
@@ -22280,12 +22320,12 @@
       {
         "date": "2026-12-04",
         "open": 161,
-        "high": 161.32,
+        "high": 161.9,
         "low": 158.77,
-        "close": 159.87,
-        "volume": 9088875,
-        "ema20": 169.44,
-        "sma50": 175.76
+        "close": 161.9,
+        "volume": 28306153,
+        "ema20": 169.63,
+        "sma50": 175.8
       }
     ]
   },
@@ -22294,25 +22334,25 @@
     "name": "Hindalco Industries Ltd.",
     "sector": "Metals & Mining",
     "indexGroup": "Nifty Metal",
-    "price": 905.7,
-    "change": -8.55,
-    "changePercent": -0.94,
-    "volume": 561970,
-    "high24h": 914.15,
-    "low24h": 903.3,
+    "price": 907.5,
+    "change": -6.75,
+    "changePercent": -0.74,
+    "volume": 4673396,
+    "high24h": 915,
+    "low24h": 900.15,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 905.7,
-    "targetPrice": 815.13,
-    "stopLoss": 950.99,
+    "entryPrice": 907.5,
+    "targetPrice": 816.75,
+    "stopLoss": 952.88,
     "indicators": {
-      "rsi": 45.58,
-      "macdLine": -3.41,
-      "signalLine": -2.64,
-      "histogram": -0.77,
-      "ema20": 917.78,
-      "sma50": 921.15
+      "rsi": 46.05,
+      "macdLine": -3.27,
+      "signalLine": -2.61,
+      "histogram": -0.66,
+      "ema20": 917.95,
+      "sma50": 921.19
     },
     "history": [
       {
@@ -22918,12 +22958,12 @@
       {
         "date": "2026-12-04",
         "open": 912,
-        "high": 914.15,
-        "low": 903.3,
-        "close": 905.7,
-        "volume": 561970,
-        "ema20": 917.78,
-        "sma50": 921.15
+        "high": 915,
+        "low": 900.15,
+        "close": 907.5,
+        "volume": 4673396,
+        "ema20": 917.95,
+        "sma50": 921.19
       }
     ]
   },
@@ -22932,24 +22972,24 @@
     "name": "Vedanta Ltd.",
     "sector": "Metals & Mining",
     "indexGroup": "Nifty Metal",
-    "price": 237.75,
-    "change": -1.5,
-    "changePercent": -0.63,
-    "volume": 1486825,
+    "price": 237.9,
+    "change": -1.35,
+    "changePercent": -0.56,
+    "volume": 5901728,
     "high24h": 240,
-    "low24h": 236.65,
+    "low24h": 236.25,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 237.75,
-    "targetPrice": 213.97,
-    "stopLoss": 249.64,
+    "entryPrice": 237.9,
+    "targetPrice": 214.11,
+    "stopLoss": 249.8,
     "indicators": {
-      "rsi": 41.7,
-      "macdLine": -3.21,
+      "rsi": 41.82,
+      "macdLine": -3.2,
       "signalLine": -2.61,
-      "histogram": -0.6,
-      "ema20": 243.86,
+      "histogram": -0.59,
+      "ema20": 243.87,
       "sma50": 249.43
     },
     "history": [
@@ -23557,10 +23597,10 @@
         "date": "2026-12-04",
         "open": 240,
         "high": 240,
-        "low": 236.65,
-        "close": 237.75,
-        "volume": 1486825,
-        "ema20": 243.86,
+        "low": 236.25,
+        "close": 237.9,
+        "volume": 5901728,
+        "ema20": 243.87,
         "sma50": 249.43
       }
     ]
@@ -23570,24 +23610,24 @@
     "name": "Steel Authority of India Ltd.",
     "sector": "Metals & Mining",
     "indexGroup": "Nifty Metal",
-    "price": 159.13,
-    "change": -0.87,
-    "changePercent": -0.54,
-    "volume": 2454645,
+    "price": 159.2,
+    "change": -0.8,
+    "changePercent": -0.5,
+    "volume": 8207281,
     "high24h": 159.98,
-    "low24h": 157.6,
+    "low24h": 156.76,
     "signal": "SELL",
     "signalStrength": 72,
     "signalReason": "Reduce / SELL: Bearish MACD signal line crossover and price breakdown below 20-day EMA.",
-    "entryPrice": 159.13,
-    "targetPrice": 143.22,
-    "stopLoss": 167.09,
+    "entryPrice": 159.2,
+    "targetPrice": 143.28,
+    "stopLoss": 167.16,
     "indicators": {
-      "rsi": 37.59,
-      "macdLine": -3.07,
+      "rsi": 37.67,
+      "macdLine": -3.06,
       "signalLine": -2.66,
-      "histogram": -0.41,
-      "ema20": 164.47,
+      "histogram": -0.4,
+      "ema20": 164.48,
       "sma50": 170.01
     },
     "history": [
@@ -24195,10 +24235,10 @@
         "date": "2026-12-04",
         "open": 159.98,
         "high": 159.98,
-        "low": 157.6,
-        "close": 159.13,
-        "volume": 2454645,
-        "ema20": 164.47,
+        "low": 156.76,
+        "close": 159.2,
+        "volume": 8207281,
+        "ema20": 164.48,
         "sma50": 170.01
       }
     ]
@@ -24208,25 +24248,25 @@
     "name": "National Aluminium Co Ltd.",
     "sector": "Metals & Mining",
     "indexGroup": "Nifty Metal",
-    "price": 300.45,
-    "change": -2.3,
-    "changePercent": -0.76,
-    "volume": 1128154,
+    "price": 300.95,
+    "change": -1.8,
+    "changePercent": -0.59,
+    "volume": 5854376,
     "high24h": 302.45,
-    "low24h": 298.5,
+    "low24h": 293.2,
     "signal": "HOLD",
     "signalStrength": 50,
     "signalReason": "No strong momentum or breakout indicators detected. Price consolidation.",
-    "entryPrice": 300.45,
-    "targetPrice": 324.49,
-    "stopLoss": 288.43,
+    "entryPrice": 300.95,
+    "targetPrice": 325.03,
+    "stopLoss": 288.91,
     "indicators": {
-      "rsi": 41.88,
-      "macdLine": -6.28,
+      "rsi": 42.14,
+      "macdLine": -6.24,
       "signalLine": -6.3,
-      "histogram": 0.02,
-      "ema20": 309.39,
-      "sma50": 321.46
+      "histogram": 0.05,
+      "ema20": 309.44,
+      "sma50": 321.47
     },
     "history": [
       {
@@ -24833,11 +24873,11 @@
         "date": "2026-12-04",
         "open": 302,
         "high": 302.45,
-        "low": 298.5,
-        "close": 300.45,
-        "volume": 1128154,
-        "ema20": 309.39,
-        "sma50": 321.46
+        "low": 293.2,
+        "close": 300.95,
+        "volume": 5854376,
+        "ema20": 309.44,
+        "sma50": 321.47
       }
     ]
   }
