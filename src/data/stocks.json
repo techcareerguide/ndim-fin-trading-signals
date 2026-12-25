@@ -7,7 +7,7 @@
     "price": 1228.8,
     "change": -6.2,
     "changePercent": -0.5,
-    "volume": 9095754,
+    "volume": 8846107,
     "high24h": 1235.6,
     "low24h": 1223,
     "signal": "SELL",
@@ -641,7 +641,7 @@
         "high": 1235.6,
         "low": 1223,
         "close": 1228.8,
-        "volume": 9095754,
+        "volume": 8846107,
         "ema20": 1277.13,
         "sma50": 1284.34
       }
@@ -655,7 +655,7 @@
     "price": 2474.9,
     "change": -25.1,
     "changePercent": -1,
-    "volume": 2066077,
+    "volume": 2006973,
     "high24h": 2509.6,
     "low24h": 2456.9,
     "signal": "SELL",
@@ -1289,7 +1289,7 @@
         "high": 2509.6,
         "low": 2456.9,
         "close": 2474.9,
-        "volume": 2066077,
+        "volume": 2006973,
         "ema20": 2543.09,
         "sma50": 2504.3
       }
@@ -1303,7 +1303,7 @@
     "price": 1083.5,
     "change": -22.5,
     "changePercent": -2.03,
-    "volume": 6216949,
+    "volume": 6044106,
     "high24h": 1109.5,
     "low24h": 1079,
     "signal": "SELL",
@@ -1937,7 +1937,7 @@
         "high": 1109.5,
         "low": 1079,
         "close": 1083.5,
-        "volume": 6216949,
+        "volume": 6044106,
         "ema20": 1140.92,
         "sma50": 1148.28
       }
@@ -1951,7 +1951,7 @@
     "price": 859.8,
     "change": -5.2,
     "changePercent": -0.6,
-    "volume": 16027034,
+    "volume": 15537659,
     "high24h": 865,
     "low24h": 854,
     "signal": "HOLD",
@@ -2585,7 +2585,7 @@
         "high": 865,
         "low": 854,
         "close": 859.8,
-        "volume": 16027034,
+        "volume": 15537659,
         "ema20": 858.11,
         "sma50": 800.61
       }
@@ -2599,7 +2599,7 @@
     "price": 1630,
     "change": -2.1,
     "changePercent": -0.13,
-    "volume": 8214119,
+    "volume": 8030941,
     "high24h": 1639.3,
     "low24h": 1622.5,
     "signal": "SELL",
@@ -3233,7 +3233,7 @@
         "high": 1639.3,
         "low": 1622.5,
         "close": 1630,
-        "volume": 8214119,
+        "volume": 8030941,
         "ema20": 1631.44,
         "sma50": 1549.76
       }
@@ -3247,7 +3247,7 @@
     "price": 1092,
     "change": 0.2,
     "changePercent": 0.02,
-    "volume": 6344698,
+    "volume": 6214124,
     "high24h": 1096,
     "low24h": 1085.3,
     "signal": "SELL",
@@ -3881,7 +3881,7 @@
         "high": 1096,
         "low": 1085.3,
         "close": 1092,
-        "volume": 6344698,
+        "volume": 6214124,
         "ema20": 1102.37,
         "sma50": 1062.31
       }
@@ -3895,7 +3895,7 @@
     "price": 1940,
     "change": -50,
     "changePercent": -2.51,
-    "volume": 6686330,
+    "volume": 6523761,
     "high24h": 1985,
     "low24h": 1930.6,
     "signal": "SELL",
@@ -4529,7 +4529,7 @@
         "high": 1985,
         "low": 1930.6,
         "close": 1940,
-        "volume": 6686330,
+        "volume": 6523761,
         "ema20": 2021.37,
         "sma50": 2021.92
       }
@@ -4543,7 +4543,7 @@
     "price": 4220,
     "change": -65.4,
     "changePercent": -1.53,
-    "volume": 1031417,
+    "volume": 1007074,
     "high24h": 4285.8,
     "low24h": 4207.5,
     "signal": "HOLD",
@@ -5177,7 +5177,7 @@
         "high": 4285.8,
         "low": 4207.5,
         "close": 4220,
-        "volume": 1031417,
+        "volume": 1007074,
         "ema20": 4204.79,
         "sma50": 4037.77
       }
@@ -5191,7 +5191,7 @@
     "price": 296.5,
     "change": -7.4,
     "changePercent": -2.44,
-    "volume": 13337358,
+    "volume": 13117553,
     "high24h": 304.3,
     "low24h": 295.45,
     "signal": "SELL",
@@ -5825,7 +5825,7 @@
         "high": 304.3,
         "low": 295.45,
         "close": 296.5,
-        "volume": 13337358,
+        "volume": 13117553,
         "ema20": 300.1,
         "sma50": 287.41
       }
@@ -5839,7 +5839,7 @@
     "price": 2125,
     "change": -64,
     "changePercent": -2.92,
-    "volume": 1109447,
+    "volume": 1073395,
     "high24h": 2180,
     "low24h": 2115.6,
     "signal": "SELL",
@@ -6473,7 +6473,7 @@
         "high": 2180,
         "low": 2115.6,
         "close": 2125,
-        "volume": 1109447,
+        "volume": 1073395,
         "ema20": 2153.81,
         "sma50": 2038.55
       }
@@ -6487,7 +6487,7 @@
     "price": 267.8,
     "change": -0.4,
     "changePercent": -0.15,
-    "volume": 5380949,
+    "volume": 5152781,
     "high24h": 271,
     "low24h": 265.8,
     "signal": "HOLD",
@@ -7121,7 +7121,7 @@
         "high": 271,
         "low": 265.8,
         "close": 267.8,
-        "volume": 5380949,
+        "volume": 5152781,
         "ema20": 266.08,
         "sma50": 261.45
       }
@@ -7135,7 +7135,7 @@
     "price": 316.2,
     "change": -3.2,
     "changePercent": -1,
-    "volume": 8376102,
+    "volume": 8166969,
     "high24h": 322.35,
     "low24h": 313.5,
     "signal": "SELL",
@@ -7769,7 +7769,7 @@
         "high": 322.35,
         "low": 313.5,
         "close": 316.2,
-        "volume": 8376102,
+        "volume": 8166969,
         "ema20": 319.7,
         "sma50": 317.88
       }
@@ -7783,7 +7783,7 @@
     "price": 216.54,
     "change": -1.35,
     "changePercent": -0.62,
-    "volume": 5959235,
+    "volume": 5665357,
     "high24h": 217.5,
     "low24h": 214.75,
     "signal": "SELL",
@@ -8417,7 +8417,7 @@
         "high": 217.5,
         "low": 214.75,
         "close": 216.54,
-        "volume": 5959235,
+        "volume": 5665357,
         "ema20": 219.7,
         "sma50": 224.18
       }
@@ -8431,7 +8431,7 @@
     "price": 1309.4,
     "change": 2.2,
     "changePercent": 0.17,
-    "volume": 962440,
+    "volume": 916962,
     "high24h": 1326,
     "low24h": 1299,
     "signal": "SELL",
@@ -9065,7 +9065,7 @@
         "high": 1326,
         "low": 1299,
         "close": 1309.4,
-        "volume": 962440,
+        "volume": 916962,
         "ema20": 1315.34,
         "sma50": 1299.22
       }
@@ -9079,7 +9079,7 @@
     "price": 4776,
     "change": -69,
     "changePercent": -1.42,
-    "volume": 362271,
+    "volume": 348935,
     "high24h": 4868.8,
     "low24h": 4776,
     "signal": "BUY",
@@ -9713,7 +9713,7 @@
         "high": 4868.8,
         "low": 4776,
         "close": 4776,
-        "volume": 362271,
+        "volume": 348935,
         "ema20": 4742.86,
         "sma50": 4658.43
       }
@@ -9727,7 +9727,7 @@
     "price": 510,
     "change": -0.6,
     "changePercent": -0.12,
-    "volume": 8724379,
+    "volume": 8475761,
     "high24h": 515.7,
     "low24h": 507.2,
     "signal": "SELL",
@@ -10361,7 +10361,7 @@
         "high": 515.7,
         "low": 507.2,
         "close": 510,
-        "volume": 8724379,
+        "volume": 8475761,
         "ema20": 512.41,
         "sma50": 488.14
       }
@@ -10375,7 +10375,7 @@
     "price": 1393.3,
     "change": -7.8,
     "changePercent": -0.56,
-    "volume": 4426928,
+    "volume": 4304562,
     "high24h": 1403.8,
     "low24h": 1389.5,
     "signal": "SELL",
@@ -11009,7 +11009,7 @@
         "high": 1403.8,
         "low": 1389.5,
         "close": 1393.3,
-        "volume": 4426928,
+        "volume": 4304562,
         "ema20": 1407.31,
         "sma50": 1343.97
       }
@@ -11023,7 +11023,7 @@
     "price": 1015.2,
     "change": 21.85,
     "changePercent": 2.2,
-    "volume": 4649702,
+    "volume": 4624480,
     "high24h": 1029.65,
     "low24h": 995.3,
     "signal": "BUY",
@@ -11657,7 +11657,7 @@
         "high": 1029.65,
         "low": 995.3,
         "close": 1015.2,
-        "volume": 4649702,
+        "volume": 4624480,
         "ema20": 973.18,
         "sma50": 922.36
       }
@@ -11671,7 +11671,7 @@
     "price": 142.49,
     "change": -0.13,
     "changePercent": -0.09,
-    "volume": 15980405,
+    "volume": 15980580,
     "high24h": 144.65,
     "low24h": 141.51,
     "signal": "SELL",
@@ -12305,7 +12305,7 @@
         "high": 144.65,
         "low": 141.51,
         "close": 142.49,
-        "volume": 15980405,
+        "volume": 15980580,
         "ema20": 144.82,
         "sma50": 137.59
       }
@@ -12319,7 +12319,7 @@
     "price": 294.5,
     "change": -0.2,
     "changePercent": -0.07,
-    "volume": 3410832,
+    "volume": 3347448,
     "high24h": 296.15,
     "low24h": 291.9,
     "signal": "HOLD",
@@ -12953,7 +12953,7 @@
         "high": 296.15,
         "low": 291.9,
         "close": 294.5,
-        "volume": 3410832,
+        "volume": 3347448,
         "ema20": 288.47,
         "sma50": 267.58
       }
@@ -12967,7 +12967,7 @@
     "price": 341.1,
     "change": -0.4,
     "changePercent": -0.12,
-    "volume": 2190388,
+    "volume": 2133797,
     "high24h": 344.55,
     "low24h": 339.15,
     "signal": "SELL",
@@ -13601,7 +13601,7 @@
         "high": 344.55,
         "low": 339.15,
         "close": 341.1,
-        "volume": 2190388,
+        "volume": 2133797,
         "ema20": 347.71,
         "sma50": 349.39
       }
@@ -13615,7 +13615,7 @@
     "price": 80.13,
     "change": -0.87,
     "changePercent": -1.07,
-    "volume": 15588106,
+    "volume": 15446104,
     "high24h": 81.3,
     "low24h": 79.44,
     "signal": "SELL",
@@ -14249,7 +14249,7 @@
         "high": 81.3,
         "low": 79.44,
         "close": 80.13,
-        "volume": 15588106,
+        "volume": 15446104,
         "ema20": 82.32,
         "sma50": 80.5
       }
@@ -14263,7 +14263,7 @@
     "price": 182.13,
     "change": -4.93,
     "changePercent": -2.64,
-    "volume": 5560816,
+    "volume": 5404701,
     "high24h": 187.3,
     "low24h": 181.26,
     "signal": "SELL",
@@ -14897,7 +14897,7 @@
         "high": 187.3,
         "low": 181.26,
         "close": 182.13,
-        "volume": 5560816,
+        "volume": 5404701,
         "ema20": 191.04,
         "sma50": 191.01
       }
@@ -14911,7 +14911,7 @@
     "price": 1394,
     "change": -31,
     "changePercent": -2.18,
-    "volume": 1574716,
+    "volume": 1514113,
     "high24h": 1430.6,
     "low24h": 1385.8,
     "signal": "SELL",
@@ -15545,7 +15545,7 @@
         "high": 1430.6,
         "low": 1385.8,
         "close": 1394,
-        "volume": 1574716,
+        "volume": 1514113,
         "ema20": 1451.81,
         "sma50": 1423.39
       }
@@ -15559,7 +15559,7 @@
     "price": 890.7,
     "change": -33.4,
     "changePercent": -3.61,
-    "volume": 4427980,
+    "volume": 4369800,
     "high24h": 924,
     "low24h": 886.85,
     "signal": "SELL",
@@ -16193,7 +16193,7 @@
         "high": 924,
         "low": 886.85,
         "close": 890.7,
-        "volume": 4427980,
+        "volume": 4369800,
         "ema20": 930.42,
         "sma50": 905.66
       }
@@ -16207,7 +16207,7 @@
     "price": 4543.8,
     "change": -150.3,
     "changePercent": -3.2,
-    "volume": 46553,
+    "volume": 46560,
     "high24h": 4678.1,
     "low24h": 4521.5,
     "signal": "HOLD",
@@ -16841,7 +16841,7 @@
         "high": 4678.1,
         "low": 4521.5,
         "close": 4543.8,
-        "volume": 46553,
+        "volume": 46560,
         "ema20": 4466.6,
         "sma50": 4230.81
       }
@@ -16855,7 +16855,7 @@
     "price": 2180,
     "change": -108,
     "changePercent": -4.72,
-    "volume": 1866348,
+    "volume": 1851717,
     "high24h": 2286.7,
     "low24h": 2178.5,
     "signal": "SELL",
@@ -17489,7 +17489,7 @@
         "high": 2286.7,
         "low": 2178.5,
         "close": 2180,
-        "volume": 1866348,
+        "volume": 1851717,
         "ema20": 2218.23,
         "sma50": 2092.6
       }
@@ -17503,7 +17503,7 @@
     "price": 6035,
     "change": -195,
     "changePercent": -3.13,
-    "volume": 277673,
+    "volume": 273995,
     "high24h": 6250,
     "low24h": 5997.5,
     "signal": "SELL",
@@ -18137,7 +18137,7 @@
         "high": 6250,
         "low": 5997.5,
         "close": 6035,
-        "volume": 277673,
+        "volume": 273995,
         "ema20": 6248.31,
         "sma50": 6095.65
       }
@@ -18151,7 +18151,7 @@
     "price": 13231,
     "change": -219,
     "changePercent": -1.63,
-    "volume": 262422,
+    "volume": 256444,
     "high24h": 13490,
     "low24h": 13190,
     "signal": "SELL",
@@ -18785,7 +18785,7 @@
         "high": 13490,
         "low": 13190,
         "close": 13231,
-        "volume": 262422,
+        "volume": 256444,
         "ema20": 13477.96,
         "sma50": 12802.86
       }
@@ -18799,7 +18799,7 @@
     "price": 3442,
     "change": -62.6,
     "changePercent": -1.79,
-    "volume": 1617342,
+    "volume": 1581139,
     "high24h": 3510.3,
     "low24h": 3434,
     "signal": "HOLD",
@@ -19433,7 +19433,7 @@
         "high": 3510.3,
         "low": 3434,
         "close": 3442,
-        "volume": 1617342,
+        "volume": 1581139,
         "ema20": 3440.27,
         "sma50": 3251.06
       }
@@ -19447,7 +19447,7 @@
     "price": 10385,
     "change": 35,
     "changePercent": 0.34,
-    "volume": 238829,
+    "volume": 238879,
     "high24h": 10420,
     "low24h": 10275,
     "signal": "HOLD",
@@ -20081,7 +20081,7 @@
         "high": 10420,
         "low": 10275,
         "close": 10385,
-        "volume": 238829,
+        "volume": 238879,
         "ema20": 10420.44,
         "sma50": 10474.98
       }
@@ -20095,7 +20095,7 @@
     "price": 5230,
     "change": -20,
     "changePercent": -0.38,
-    "volume": 245169,
+    "volume": 239373,
     "high24h": 5292,
     "low24h": 5197.5,
     "signal": "SELL",
@@ -20729,7 +20729,7 @@
         "high": 5292,
         "low": 5197.5,
         "close": 5230,
-        "volume": 245169,
+        "volume": 239373,
         "ema20": 5352.2,
         "sma50": 5348.45
       }
@@ -20743,7 +20743,7 @@
     "price": 8335,
     "change": -69,
     "changePercent": -0.82,
-    "volume": 179797,
+    "volume": 175729,
     "high24h": 8425,
     "low24h": 8333,
     "signal": "HOLD",
@@ -21377,7 +21377,7 @@
         "high": 8425,
         "low": 8333,
         "close": 8335,
-        "volume": 179797,
+        "volume": 175729,
         "ema20": 8241.12,
         "sma50": 7808.26
       }
@@ -21391,7 +21391,7 @@
     "price": 4240,
     "change": -42.5,
     "changePercent": -0.99,
-    "volume": 244693,
+    "volume": 235639,
     "high24h": 4290.5,
     "low24h": 4224.6,
     "signal": "SELL",
@@ -22025,7 +22025,7 @@
         "high": 4290.5,
         "low": 4224.6,
         "close": 4240,
-        "volume": 244693,
+        "volume": 235639,
         "ema20": 4353.96,
         "sma50": 4330.46
       }
@@ -22039,7 +22039,7 @@
     "price": 158.41,
     "change": -0.91,
     "changePercent": -0.57,
-    "volume": 14565496,
+    "volume": 14133897,
     "high24h": 160.1,
     "low24h": 157.76,
     "signal": "HOLD",
@@ -22673,7 +22673,7 @@
         "high": 160.1,
         "low": 157.76,
         "close": 158.41,
-        "volume": 14565496,
+        "volume": 14133897,
         "ema20": 163.14,
         "sma50": 170.26
       }
@@ -22687,7 +22687,7 @@
     "price": 919.55,
     "change": 1.8,
     "changePercent": 0.2,
-    "volume": 3185643,
+    "volume": 3101057,
     "high24h": 923.45,
     "low24h": 915,
     "signal": "HOLD",
@@ -23321,7 +23321,7 @@
         "high": 923.45,
         "low": 915,
         "close": 919.55,
-        "volume": 3185643,
+        "volume": 3101057,
         "ema20": 919.67,
         "sma50": 915.06
       }
@@ -23335,7 +23335,7 @@
     "price": 222,
     "change": -0.8,
     "changePercent": -0.36,
-    "volume": 4300791,
+    "volume": 4248110,
     "high24h": 224.3,
     "low24h": 221.75,
     "signal": "SELL",
@@ -23969,7 +23969,7 @@
         "high": 224.3,
         "low": 221.75,
         "close": 222,
-        "volume": 4300791,
+        "volume": 4248110,
         "ema20": 232.63,
         "sma50": 241.08
       }
@@ -23983,7 +23983,7 @@
     "price": 153.25,
     "change": -0.25,
     "changePercent": -0.16,
-    "volume": 9379501,
+    "volume": 9290209,
     "high24h": 155.46,
     "low24h": 152.33,
     "signal": "SELL",
@@ -24617,7 +24617,7 @@
         "high": 155.46,
         "low": 152.33,
         "close": 153.25,
-        "volume": 9379501,
+        "volume": 9290209,
         "ema20": 157.79,
         "sma50": 164.11
       }
@@ -24631,7 +24631,7 @@
     "price": 291.7,
     "change": -0.8,
     "changePercent": -0.27,
-    "volume": 1936426,
+    "volume": 1879253,
     "high24h": 294.65,
     "low24h": 290.6,
     "signal": "SELL",
@@ -25265,7 +25265,7 @@
         "high": 294.65,
         "low": 290.6,
         "close": 291.7,
-        "volume": 1936426,
+        "volume": 1879253,
         "ema20": 300.84,
         "sma50": 310.5
       }
